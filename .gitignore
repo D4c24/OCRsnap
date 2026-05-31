@@ -25,6 +25,10 @@ data/raw/*.sqlite
  
 # Logs
 logs/*.log
+errors.log
+
+# OCR output
+output.txt
  
 # OS
 .DS_Store
