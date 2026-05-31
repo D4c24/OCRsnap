@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+ 
+# Environment
+.env
+.env.local
+ 
+# Telegram session
+*.session
+
+# Database
+data/raw/*.db
+data/raw/*.sqlite
+ 
+# IDE
+.vscode/
+.idea/
+*.swp
+ 
+# Logs
+logs/*.log
+ 
+# OS
+.DS_Store
+Thumbs.db
